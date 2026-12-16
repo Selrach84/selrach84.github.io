@@ -155,13 +155,12 @@ h1 {
   font-family: var(--display);
   font-weight: 700;
   font-size: clamp(2.7rem, 7.4vw, 5.9rem);
-  line-height: 1.3;
+  line-height: .93;
   letter-spacing: -0.035em;
-  margin: 14px 0 22px;
+  margin: 22px 0 22px;
   color: #fff;
 }
 .h1-line { display: block; }
-.h1-line + .h1-line { margin-top: -0.28em; }
 .h1-line.accent {
   background: linear-gradient(100deg, var(--cyan) 10%, #9ef3ff 55%, var(--violet) 105%);
   -webkit-background-clip: text;
@@ -248,7 +247,7 @@ h1 {
 .filter-status { margin-left: auto; font-size: 11.5px; color: var(--text-mute); }
 
 /* ---------- cards ---------- */
-.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 16px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
 .card { display: flex; }
 .card.hidden { display: none; }
 .card-btn {
@@ -358,7 +357,7 @@ dialog.case[open] { animation: caseIn .18s ease-out; }
 }
 
 /* ---------- services ---------- */
-.svc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px; margin-top: 40px; }
+.svc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-top: 40px; }
 .svc {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -381,7 +380,7 @@ dialog.case[open] { animation: caseIn .18s ease-out; }
 .ai-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 30px; align-items: start; margin-top: 38px; }
 .ai-story p { color: var(--text-dim); margin-bottom: 14px; font-size: 15.5px; }
 .ai-story b { color: var(--text); }
-.ai-os-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px; margin-top: 24px; }
+.ai-os-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 24px; }
 .os-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 22px 20px; }
 .os-card h3 { font-family: var(--display); font-size: 18px; font-weight: 600; color: #fff; margin-bottom: 8px; }
 .os-card p { font-size: 13.5px; color: var(--text-dim); }
